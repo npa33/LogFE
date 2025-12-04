@@ -1,0 +1,36 @@
+@import "../../assets/styles/constants.scss";
+@import "../../assets/styles/colors.scss";
+
+.dashboard-container {
+  .ant-card-body {
+    border: 1px solid #ddd;
+    padding: 5px !important
+  }
+  .title {
+    font-size: 20px;
+    font-weight: bold;
+  }
+  .wrap-ds {
+    background: #f1f1f1;
+    border-radius: 10px;
+  }
+  .title-mobile {
+    text-align: center;
+    font-weight: bold;
+    padding: 10px 0px;
+  }
+
+  .total-sp {
+    color: #ffffff;
+    background-color: rgb(238, 0, 51);
+    border-radius: 6px;
+    padding: 6px;
+    font-family: "Magistral-Book", sans-serif !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .total-sp{
+    font-size: 12px;
+  }
+}
